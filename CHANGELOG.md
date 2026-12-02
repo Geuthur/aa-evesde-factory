@@ -28,6 +28,10 @@ Section Order:
 
 <!-- Your changes go here -->
 
+### Changed
+
+- Tests: the Alliance Auth 6 pre-release in the optional extra `tests-allianceauth-development` is raised to `>=6.0.0a2`
+
 ## [0.3.0] - 2026-11-22
 
 ### Changed
