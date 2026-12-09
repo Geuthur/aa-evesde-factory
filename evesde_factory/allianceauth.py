@@ -12,10 +12,10 @@ import factory
 import factory.fuzzy
 
 # Django
-from django.contrib.auth import get_user_model
 from django.db.models import Max
 
 # Alliance Auth
+from allianceauth.authentication.models import User
 from allianceauth.eveonline.models import (
     EveAllianceInfo,
     EveCharacter,
@@ -27,7 +27,6 @@ from allianceauth.tests.auth_utils import AuthUtils
 from evesde_factory.utils import add_character_to_user
 
 T = TypeVar("T")
-User = get_user_model()
 
 
 # pylint: disable=no-self-argument

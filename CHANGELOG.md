@@ -31,6 +31,7 @@ Section Order:
 ### Changed
 
 - Requires Alliance Auth 5.5 or newer
+- `UserFactory` and the helpers in `utils.py` use the Alliance Auth proxy `User` from `allianceauth.authentication.models` instead of `get_user_model()` and `django.contrib.auth.models`
 - CI: checks run only on pull requests and pushes to `master`; the separate PyPI build test workflow is removed, `release.yml` builds the package on release
 - CI: Python tests run on 3.12 to 3.14 (3.10 and 3.11 dropped) and also against MySQL 9.7
 - Requires Python 3.12 or newer
