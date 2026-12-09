@@ -28,14 +28,14 @@ Section Order:
 
 <!-- Your changes go here -->
 
+## [0.4.0] - 2026-12-09
+
 ### Changed
 
 - Requires Alliance Auth 5.5 or newer
 - `UserFactory` and the helpers in `utils.py` use the Alliance Auth proxy `User` from `allianceauth.authentication.models` instead of `get_user_model()` and `django.contrib.auth.models`
 - CI: checks run only on pull requests and pushes to `master`; the separate PyPI build test workflow is removed, `release.yml` builds the package on release
-- CI: Python tests run on 3.12 to 3.14 (3.10 and 3.11 dropped) and also against MySQL 9.7
-- Requires Python 3.12 or newer
-- pre-commit targets Python 3.12 (pyupgrade, black, blacken-docs, pylint), `tox.ini` no longer lists Python 3.11
+- Requires Python 3.12 or newer; CI tests Python 3.12 to 3.14 and also MySQL 9.7, pre-commit and tox target 3.12
 
 ## [0.3.0] - 2026-11-22
 
@@ -128,4 +128,5 @@ Section Order:
 [0.2.0]: https://github.com/Geuthur/aa-evesde-factory/compare/v0.1.0...v0.2.0 "v0.2.0"
 [0.2.1]: https://github.com/Geuthur/aa-evesde-factory/compare/v0.2.0...v0.2.1 "v0.2.1"
 [0.3.0]: https://github.com/Geuthur/aa-evesde-factory/compare/v0.2.1...v0.3.0 "v0.3.0"
-[in development]: https://github.com/Geuthur/aa-evesde-factory/compare/v0.3.0...HEAD "In Development"
+[0.4.0]: https://github.com/Geuthur/aa-evesde-factory/compare/v0.3.0...v0.4.0 "v0.4.0"
+[in development]: https://github.com/Geuthur/aa-evesde-factory/compare/v0.4.0...HEAD "In Development"
