@@ -30,7 +30,7 @@ T = TypeVar("T")
 
 
 # pylint: disable=no-self-argument
-class BaseMetaFactory(Generic[T], factory.base.FactoryMetaClass):
+class BaseMetaFactory(Generic[T], factory.base.FactoryMetaClass):  # noqa: UP046  # used as metaclass=BaseMetaFactory[Model]
     def __call__(cls, *args, **kwargs) -> T:
         return super().__call__(*args, **kwargs)
 
