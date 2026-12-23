@@ -30,6 +30,7 @@ Section Order:
 
 ### Changed
 
+- [CHANGE] CI: pull requests test the required combinations and Python 3.14 (5 jobs instead of 15); all combinations and Alliance Auth 6 run weekly, by hand and in release pull requests
 - [CHANGE] Ruff replaces flake8, isort, black, pyupgrade, yesqa, black-disable-checker, pygrep-hooks and the pre-commit hooks `check-ast`, `debug-statements` and `check-builtin-literals`; `.flake8` and `.isort.cfg` move to `.ruff.toml`; pylint runs on all CPU cores (`--jobs=0`)
 
 ### Fixed
