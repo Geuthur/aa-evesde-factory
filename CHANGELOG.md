@@ -28,14 +28,16 @@ Section Order:
 
 <!-- Your changes go here -->
 
-### Changed
-
-- [CHANGE] CI: pull requests test the required combinations and Python 3.14 (5 jobs instead of 15); all combinations and Alliance Auth 6 run weekly, by hand and in release pull requests
-- [CHANGE] Ruff replaces flake8, isort, black, pyupgrade, yesqa, black-disable-checker, pygrep-hooks and the pre-commit hooks `check-ast`, `debug-statements` and `check-builtin-literals`; `.flake8` and `.isort.cfg` move to `.ruff.toml`; pylint runs on all CPU cores (`--jobs=0`)
+## [0.4.1] - 2026-12-27
 
 ### Fixed
 
-- [FIX] Weblate project slug in `.make/config.ini` is `allianceauth` (was `alliance-auth`), so `Report-Msgid-Bugs-To` in the translation files points to the right Weblate page
+- Weblate project slug in `.make/config.ini` is `allianceauth` (was `alliance-auth`), so `Report-Msgid-Bugs-To` in the translation files points to the right Weblate page
+
+### Changed
+
+- CI: pull requests test the required combinations and Python 3.14 (5 jobs instead of 15); all combinations and Alliance Auth 6 run weekly, by hand and in release pull requests
+- Ruff replaces flake8, isort, black, pyupgrade, yesqa, black-disable-checker, pygrep-hooks and the pre-commit hooks `check-ast`, `debug-statements` and `check-builtin-literals`; `.flake8` and `.isort.cfg` move to `.ruff.toml`; pylint runs on all CPU cores (`--jobs=0`)
 
 ## [0.4.0] - 2026-12-09
 
@@ -138,4 +140,5 @@ Section Order:
 [0.2.1]: https://github.com/Geuthur/aa-evesde-factory/compare/v0.2.0...v0.2.1 "v0.2.1"
 [0.3.0]: https://github.com/Geuthur/aa-evesde-factory/compare/v0.2.1...v0.3.0 "v0.3.0"
 [0.4.0]: https://github.com/Geuthur/aa-evesde-factory/compare/v0.3.0...v0.4.0 "v0.4.0"
-[in development]: https://github.com/Geuthur/aa-evesde-factory/compare/v0.4.0...HEAD "In Development"
+[0.4.1]: https://github.com/Geuthur/aa-evesde-factory/compare/v0.4.0...v0.4.1 "v0.4.1"
+[in development]: https://github.com/Geuthur/aa-evesde-factory/compare/v0.4.1...HEAD "In Development"
